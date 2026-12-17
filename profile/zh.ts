@@ -62,15 +62,15 @@ const postcardText = [
 
 export const profileZh: Profile = {
   lang: "zh-CN",
-  name: "林文",
-  handle: "@linwen",
-  role: "设计工程师",
-  location: "上海",
-  timezone: "Asia/Shanghai",
-  bio: "我做小而有手感的界面，让人想伸手拿起来的那种。产品设计和前端开发，一共做了八年。",
-  coverTitle: "林文 · 作品集",
+  name: "陈雨彤",
+  handle: "@bowengao816",
+  role: "网络与新媒体",
+  location: "沈阳",
+  timezone: "Asia",
+  bio: "沈阳城市学院网络与新媒体专业学生，关注摄影、剪辑与新媒体传播。",
+  coverTitle: "陈雨彤 · 个人作品集",
   seal,
-  source: "https://github.com/qzz0518/sasshi",
+  source: "https://github.com/bowengao816/bowengao816.github.io",
   links: [
     { label: "邮箱", href: "mailto:i@zerah.cc" },
     { label: "GitHub", href: "https://github.com/qzz0518" },
